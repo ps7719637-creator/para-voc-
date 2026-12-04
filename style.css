@@ -1,0 +1,215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff0f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(200, 100, 140, 0.15);
+}
+
+h1 {
+    color: #d85b91;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #76546a;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #f5a6c4;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.carta-container {
+    text-align: center;
+    margin-top: 35px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.carta-container h2 {
+    color: #d85b91;
+    margin-bottom: 20px;
+}
+
+.envelope {
+    font-size: 65px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.envelope:active {
+    transform: scale(1.2);
+}
+
+.carta {
+    display: none;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 20px;
+    animation: aparecer 0.7s ease;
+}
+
+.carta.aberta {
+    display: block;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 25px;
+    pointer-events: none;
+    animation: subir 4s linear forwards;
+    z-index: 999;
+}
+
+@keyframes subir {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.surpresa {
+    text-align: center;
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    margin-top: 30px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 5px 20px rgba(200, 100, 140, 0.15);
+}
+
+.surpresa button {
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.surpresa button:active {
+    transform: scale(0.95);
+}
+
+#mensagemSecreta {
+    animation: aparecer 0.8s ease;
+    margin-top: 20px;
+}
+
+.rodape {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: #d85b91;
+    font-size: 13px;
+}
+
+.rodape span {
+    font-size: 28px;
+}
+#telaInicial {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #fff0f5, #fbd2e0, #ffe4ec);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    z-index: 1000;
+    animation: entrada 1s ease;
+}
+
+#telaInicial h1 {
+    color: #d85b91;
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+#telaInicial p {
+    margin: 15px 0;
+    color: #76546a;
+}
+
+#telaInicial button {
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(216, 91, 145, 0.2);
+    transition: transform 0.3s;
+}
+
+#telaInicial button:active {
+    transform: scale(0.92);
+}
+
+@keyframes entrada {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes flutuar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.motivo {
+    background: linear-gradient(135deg, #ffffff, #fff0f5);
+    color: #d85b91;
+    padding: 22px;
+    margin: 15px 0;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(216, 91, 145, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #f9d6e4;
+}
+
+.motivo:active {
+    transform: scale(0.96);
+    box-shadow: 0 2px 8px rgba(216, 91, 145, 0.2);
+}
